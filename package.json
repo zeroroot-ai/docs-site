@@ -22,22 +22,22 @@
     "fumadocs-core": "^16.17.5",
     "fumadocs-mdx": "^15.4.7",
     "fumadocs-ui": "^16.17.5",
-    "next": "16.4.2",
+    "next": "16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
-    "unist-util-visit": "^5.1.0",
+    "unist-util-visit": "^5.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/mdx": "^2.0.14",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "postcss": "^8.5.30",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^7.0.2"
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
